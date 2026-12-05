@@ -1,0 +1,30 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+*_BuiltData.uasset
+
+# IDEs and generated project files
+.idea/
+.vs/
+*.sln
+*.slnx
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+
+# Compiled files
+*.dll
+*.exe
+*.lib
+*.obj
+*.pch
